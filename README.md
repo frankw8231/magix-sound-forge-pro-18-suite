@@ -75,3 +75,4 @@ The meter now defaults to EBU R128 with a 10 second sliding window instead of th
 Magix Sound Forge Pro is a trademark of MAGIX Software GmbH. Windows and DirectX are trademarks of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies GmbH. All product names are acknowledged as property of their respective owners.
 
 <!-- m:0d4f9f0e70 -->
+
